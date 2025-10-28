@@ -8,3 +8,4 @@
 2025-10-27 18:13:37 +0000 - Implemented client-side pagination
 2025-10-27 16:55:28 +0000 - Added support for OAuth authentication
 2025-10-28 18:59:04 +0000 - Fixed issue with file permissions
+2025-10-28 18:33:46 +0000 - Fixed issue with file downloads
