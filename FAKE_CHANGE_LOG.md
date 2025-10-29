@@ -12,3 +12,4 @@
 2025-10-28 19:59:33 +0000 - Fixed issue with CSRF protection
 2025-10-28 15:17:24 +0000 - Refactored code to adhere to PEP 8 guidelines
 2025-10-29 10:15:25 +0000 - Documented API endpoints
+2025-10-29 17:00:15 +0000 - Added support for dark mode
