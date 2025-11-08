@@ -24,3 +24,4 @@
 2025-11-05 17:54:41 +0000 - Updated configuration settings
 2025-11-06 15:31:16 +0000 - Fixed XSS vulnerability
 2025-11-08 14:44:01 +0000 - Fixed issue with file downloads
+2025-11-08 09:25:09 +0000 - Added support for dark mode
