@@ -37,3 +37,4 @@
 2025-11-18 20:48:08 +0000 - Added support for web sockets
 2025-11-19 18:28:37 +0000 - Refactored code for better code organization
 2025-11-19 13:26:17 +0000 - Implemented client-side validation for forms
+2025-11-19 18:46:32 +0000 - Fixed security vulnerability
