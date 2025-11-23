@@ -44,3 +44,4 @@
 2025-11-21 09:58:50 +0000 - Added support for Docker deployment
 2025-11-22 16:26:28 +0000 - Refactored database queries
 2025-11-22 20:55:36 +0000 - Fixed issue with database connection pooling
+2025-11-23 18:37:52 +0000 - Fixed issue with file permissions
