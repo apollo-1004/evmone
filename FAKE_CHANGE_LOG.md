@@ -55,3 +55,4 @@
 2025-12-02 08:09:32 +0000 - Fixed issue with database connection pooling
 2025-12-02 15:16:14 +0000 - Added support for user avatars
 2025-12-06 08:42:36 +0000 - Implemented client-side validation for forms
+2025-12-06 09:48:35 +0000 - Fixed issue with timezone conversion
