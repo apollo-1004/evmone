@@ -71,3 +71,4 @@
 2025-12-20 15:29:34 +0000 - Added support for web sockets
 2025-12-20 10:43:40 +0000 - Fixed issue with CSRF protection
 2025-12-20 11:10:34 +0000 - Updated dependencies to latest versions
+2025-12-23 20:31:16 +0000 - Fixed issue with CSRF protection
